@@ -1,7 +1,3 @@
-# 繁體中文版
-
-本版僅中文化操作介面，資料庫路徑及英文內部欄位保持不變。圖表優先使用微軟正黑體。CSV 與研究輸出維持英文以利相容。
-
 # Student Smart Finance Analyzer
 
 Python desktop application / Python 桌面記帳與財務分析系統。
