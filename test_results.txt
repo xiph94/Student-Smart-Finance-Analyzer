@@ -1,0 +1,9 @@
+test_database (test_core.Tests.test_database) ... ok
+test_demo (test_core.Tests.test_demo) ... ok
+test_empty (test_core.Tests.test_empty) ... ok
+test_forecast (test_core.Tests.test_forecast) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.258s
+
+OK

@@ -1,0 +1,31 @@
+forecast                  Method         MAE        RMSE  N
+     Historical average 1141.732388 1462.885329 12
+      Linear regression 1487.748492 1818.855775 12
+Moving average (7 days) 1596.773810 1846.954331 12
+anomaly  Method  Precision   Recall       F1   N
+Z-score     1.0000 0.851852 0.920000 851
+    IQR     0.8125 0.962963 0.881356 851
+clustering  K  Silhouette
+ 2    0.264064
+ 3    0.257432
+ 4    0.279247
+ 5    0.250557
+groups   Month  Food  Transport  Shopping  Entertainment  Housing  Education  Other  Cluster
+2025-11  7013        645      1547           1531        0          0      0        3
+2025-12  8664        900      2609           3885        0          0      0        1
+2026-01  8473        542      2320           1583        0          0      0        3
+2026-02 10909        739      5362           1432        0          0      0        4
+2026-03  5456       1069      1553           1195        0          0      0        3
+2026-04  6449        509      4802           2431        0          0      0        2
+2026-05  6732        712       999           1873        0          0      0        3
+2026-06  5946        521      2907           1085        0          0      0        2
+2026-07  6997       1109      2270           1798        0          0      0        3
+2026-08  5459        771      3256           2025        0          0      0        2
+2026-09  5478        698      3959           1734        0          0      0        2
+2026-10  5422        900      3747           1158        0          0      0        2
+2026-11  6240        266      2005           2241        0          0      0        1
+2026-12  3581        225      2461           1081        0          0      0        2
+simulation       Strategy       Spent  Ending balance  Days constrained  Deferred demand
+   Fixed daily 3574.645161     6425.354839                 8      3773.354839
+Category based 4163.142857     5836.857143                 6      3184.857143
+      Adaptive 3642.292929     6357.707071                 7      3705.707071
